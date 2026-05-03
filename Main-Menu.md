@@ -1,5 +1,9 @@
 This is how is done **RetroCloner** menu:
 
+<img width="800" height="520" alt="menu_start" src="https://github.com/user-attachments/assets/8e290398-95cc-47dd-8b7a-1bebc55a3f48" />
+
+To enable all the menu, you should create or load a game project.
+
 **a) New Project**
 Create a new game project, by choosing its name, and the computer you want to imitate.
 
@@ -50,7 +54,3 @@ Import images, like for introduction or interface.
 
 **q) Quit**
 Quit the program.
-
-<img width="800" height="520" alt="menu_start" src="https://github.com/user-attachments/assets/8e290398-95cc-47dd-8b7a-1bebc55a3f48" />
-
-To enable all the menu, you should create or load a game project.
