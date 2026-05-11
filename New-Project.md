@@ -6,4 +6,4 @@ Press return when you have typed it. After that, you'll have to chose a preset f
 
 <img width="640" height="416" alt="new project 2" src="https://github.com/user-attachments/assets/8823c3a2-433a-44e7-b3d0-37e4511d64a9" />
 
-Press one of the letters corresponding to the computer type you want to use as preset.
+Clic on the preset you want to use.
