@@ -4,6 +4,7 @@ This is how is done **RetroCloner** menu:
 
 To enable all the menu, you should create or load a game project.
 
+
 This is a simple description of each menu:
 
 **New Project**
