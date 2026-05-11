@@ -1,2 +1,3 @@
-Just chose one of your project by pressing tab key til you find its name. After that, press return or escape to go back to the main menu.
-<img width="800" height="520" alt="load_project" src="https://github.com/user-attachments/assets/0f016dfb-43af-4982-ae33-b77b8ad11b25" />
+Just chose one of your project by using the mouse wheel till you find its name. After that, click on Ok to go back to the main menu.
+
+<img width="640" height="416" alt="load project" src="https://github.com/user-attachments/assets/5eb0f9ab-800e-4b5b-8a6a-b79b4649e005" />
