@@ -2,9 +2,9 @@ This is how is done **RetroCloner** menu:
 
 <img width="640" height="400" alt="RetroCloner" src="https://github.com/user-attachments/assets/951772ba-062a-4049-a54e-816545458291" />
 
-To enable all the menu, you should create or load a game project.
+_To enable all the menu, you should create or load a game project._
 
- 
+***
 
 This is a simple description of each menu:
 
