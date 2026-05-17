@@ -14,4 +14,4 @@ It depends in which drive you have your 'Users' folder.
 
 Just replace 'my_user_name' by your user name.
 
-<img width="640" height="447" alt="Kurgan2" src="https://github.com/user-attachments/assets/89d3ec50-f796-431b-a8fe-8eddcb16b628" />
+<img width="640" height="398" alt="Kurgan2" src="https://github.com/user-attachments/assets/0444da73-a35c-44f6-89bb-48d46cffb156" />
