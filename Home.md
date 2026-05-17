@@ -8,7 +8,9 @@ At first, when you download **RetroCloner**, you can go to the archives folder a
 
 For example, in Linux, you'll find this folder at /home/my_user_name/.local/share/love/RetroCloner/
 
-For Windows, it can be C:\Users\my_user_name\AppData\Roaming\LOVE
+For Windows, it can be C:\Users\my_user_name\AppData\Roaming\love\RetroCloner\
+
+It depends in which drive you have your 'Users' folder.
 
 Just replace 'my_user_name' by your user name.
 
