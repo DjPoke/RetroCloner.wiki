@@ -18,7 +18,7 @@ Load a previously saved game project.
 Save a game project.
 
 **Export Executable Game**
-Export a Game in the save folder. Procedure to create exe files for any computer will be explained.
+Export a Game in the save folder.
 
 **Test Game**
 Test your game.
