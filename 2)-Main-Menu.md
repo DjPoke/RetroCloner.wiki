@@ -39,7 +39,7 @@ Edit sprites. Sprites are only images used by your actors, in their animations.
 Edit animations by adding multiple sprites.
 
 **Edit Actors**
-Edit your actors by using multiple animations.
+Edit your actors by using multiple animations and parameters.
 
 **Edit Levels**
 Edit your levels, by placing blocks and actors.
