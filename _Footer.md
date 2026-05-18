@@ -1,0 +1,1 @@
+You can talk about **Retro Cloner** at the Retro Cloner Forum here (French) : [Retro Cloner discourse group](https://retrocloner.discourse.group/)
